@@ -1,1 +1,22 @@
+name: hello-nautilus
 
+on:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Show environment
+        run: |
+          python --version
+          python -c "import os; print('cpus', os.cpu_count())"
+          free -m
+          df -h .
+      - name: Test Wiktionary access
+        run: |
+          curl -sS -A "Nautilus-AI/0.1 (https://github.com/ilyahamidiniya2013/Nautilus-AI)" "https://en.wiktionary.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=run&format=json&formatversion=2" | head -c 600
