@@ -1,0 +1,33 @@
+# Tiny smoke-test corpus: short, simple, repetitive English stories.
+# Real training should use data/prepare_data.py to fetch TinyStories.
+
+The little bird went to the tree. The tree was big. The bird was happy.
+Tom wanted a ball. Mom gave Tom the ball. Tom was very happy.
+The cat saw the dog. The cat ran to the tree. The dog did not see the cat.
+Amy liked the sun. The sun was warm. Amy sat in the sun all day.
+Ben got a new toy. The toy was red. Ben played with the toy every day.
+The dog found a bone. The bone was big. The dog hid the bone in the yard.
+Lily went to the pond. She saw a fish. The fish was orange. Lily smiled.
+The boy lost his hat. The wind took the hat. The hat flew to the tree. Dad got the hat.
+Sam made a cake. The cake was sweet. Sam gave the cake to his friend. His friend was happy.
+The moon was bright. The stars were small. The girl looked at the moon and made a wish.
+The little robot had a light. The light was blue. The robot blinked and said hello.
+Mia found a shell by the sea. The shell was round. She put it to her ear and heard the sea.
+The rabbit was fast. The turtle was slow. They ran a race. The rabbit slept. The turtle won.
+The rain came down. The kids jumped in the puddles. Their boots got wet. They laughed a lot.
+Grandma told a story. The story was about a dragon. The dragon was kind and small. The kids loved it.
+The fish swam deep. The deep water was dark. The fish had a light and was not afraid.
+The puppy wanted to play. The kitten wanted to sleep. The puppy waited. Then they played together.
+Leo drew a picture. The picture had a house, a tree, and a sun. Mom put it on the wall.
+The snow fell all night. The morning was white and quiet. The kids built a snowman with a red hat.
+The bee flew to the flower. The flower was yellow. The bee made honey. The honey was sweet.
+The train went fast. The train went far. It stopped at a small town. A boy waved from the train.
+The star fell from the sky. The fox saw it fall. The fox ran to find it. The star glowed in the grass.
+Anna planted a seed. She gave it water and sun. A small green plant came up. Anna was so proud.
+The owl woke at night. The owl saw the moon. The owl sang to the moon. The forest was quiet.
+The kite went up. The wind was strong. The string pulled hard. Dad held the kite with Jack.
+The whale was huge. The whale sang a low song. The song went through the sea. The fish listened.
+The bear ate honey. The bees were not happy. The bear said sorry and ran away. The bees buzzed.
+Ella's tooth was loose. It wiggled all day. At night it fell out. Ella put it under her pillow.
+The campfire was warm. Dad told jokes. The marshmallows got golden. Everyone ate them fast.
+The rocket counted down. Three, two, one, go! The rocket flew to the stars. The crowd cheered.
