@@ -1,0 +1,2 @@
+{"question": "All humans are mortal. Socrates is human. Therefore:", "choices": ["Socrates is mortal", "Socrates is immortal", "Socrates is a god", "Nothing follows"], "answer": 0}
+{"question": "If A implies B and A is true, then:", "choices": ["B is true", "B is false", "A is false", "unknown"], "answer": 0}

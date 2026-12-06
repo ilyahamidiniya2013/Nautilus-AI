@@ -1,0 +1,45 @@
+{
+  "name": "NAUTILUS-LLM",
+  "version": "1.0.0",
+  "status": "infrastructure_complete_tiny_model_trained_14_8b_not_trained",
+  "architecture": {
+    "type": "decoder-only-transformer",
+    "positional_encoding": "rope",
+    "attention": "grouped-query-attention",
+    "normalization": "rmsnorm",
+    "feed_forward": "swiglu",
+    "activation": "silu",
+    "tied_embeddings": true,
+    "pretrained_weights_used": false
+  },
+  "target_model": {
+    "config": "configs/nautilus_14_8b.json",
+    "parameters_verified": 14835714048,
+    "trained": false,
+    "remaining_compute": "see documentation/TRAINING_REPORT.md"
+  },
+  "trained_model": {
+    "config": "configs/nautilus_tiny.json",
+    "parameters": 1180608,
+    "steps": 3000,
+    "tokens_seen": 3072000,
+    "val_loss": 1.2702,
+    "val_perplexity": 3.56,
+    "checkpoint": "checkpoints/tiny/ckpt_best.pt",
+    "safetensors": "checkpoints/tiny/model.safetensors",
+    "hf_llama_export": "checkpoints/tiny/hf_llama/"
+  },
+  "tokenizer": {
+    "type": "bpe-from-scratch",
+    "special_tokens": ["<pad>", "<unk>", "<bos>", "<eos>"],
+    "byte_fallback_ids": "4-259",
+    "target_vocab_size": 65536,
+    "trained_vocab_size": 2048,
+    "path": "checkpoints/tokenizer.json"
+  },
+  "inference": {
+    "generation": "scripts/generate.py",
+    "safety": "nautilus/safety.py (pre-prompt refusal + post-output redaction)",
+    "sampling_defaults": {"temperature": 0.8, "top_k": 50, "top_p": 0.95, "repetition_penalty": 1.1}
+  }
+}

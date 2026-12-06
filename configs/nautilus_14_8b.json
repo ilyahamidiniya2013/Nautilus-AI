@@ -1,0 +1,16 @@
+{
+  "vocab_size": 65536,
+  "n_layer": 37,
+  "hidden_size": 6144,
+  "intermediate_size": 16384,
+  "n_heads": 48,
+  "n_kv_heads": 8,
+  "head_dim": 128,
+  "max_position_embeddings": 8192,
+  "rope_theta": 10000.0,
+  "rms_norm_eps": 1e-6,
+  "dropout": 0.0,
+  "tie_word_embeddings": true,
+  "gradient_checkpointing": true,
+  "_comment": "NAUTILUS LLM v1.0 target spec. Parameter count verified analytically: 14,835,714,048 (14.836B) in [14B, 15B]. See documentation/TRAINING_REPORT.md for the full breakdown."
+}

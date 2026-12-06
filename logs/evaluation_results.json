@@ -1,0 +1,137 @@
+{
+  "perplexity_by_domain": {
+    "validation": {
+      "loss": 1.1253479540348053,
+      "perplexity": 3.0812888092843393,
+      "tokens": 10240
+    },
+    "persian_demo_seed": {
+      "loss": 3.223684585094452,
+      "perplexity": 25.120508521727796,
+      "tokens": 2560
+    }
+  },
+  "quiz_accuracy": {
+    "architecture": {
+      "domain": "architecture",
+      "n": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "random_baseline": 0.25
+    },
+    "biology": {
+      "domain": "biology",
+      "n": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "random_baseline": 0.25
+    },
+    "chemistry": {
+      "domain": "chemistry",
+      "n": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "random_baseline": 0.25
+    },
+    "cinema": {
+      "domain": "cinema",
+      "n": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "random_baseline": 0.25
+    },
+    "english": {
+      "domain": "english",
+      "n": 3,
+      "correct": 0,
+      "accuracy": 0.0,
+      "random_baseline": 0.25
+    },
+    "geography": {
+      "domain": "geography",
+      "n": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "random_baseline": 0.25
+    },
+    "history": {
+      "domain": "history",
+      "n": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "random_baseline": 0.25
+    },
+    "literature": {
+      "domain": "literature",
+      "n": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "random_baseline": 0.25
+    },
+    "logic": {
+      "domain": "logic",
+      "n": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "random_baseline": 0.25
+    },
+    "math": {
+      "domain": "math",
+      "n": 3,
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "random_baseline": 0.25
+    },
+    "music": {
+      "domain": "music",
+      "n": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "random_baseline": 0.25
+    },
+    "persian": {
+      "domain": "persian",
+      "n": 4,
+      "correct": 1,
+      "accuracy": 0.25,
+      "random_baseline": 0.25
+    },
+    "physics": {
+      "domain": "physics",
+      "n": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "random_baseline": 0.25
+    },
+    "programming": {
+      "domain": "programming",
+      "n": 2,
+      "correct": 2,
+      "accuracy": 1.0,
+      "random_baseline": 0.25
+    },
+    "reading_comprehension": {
+      "domain": "reading_comprehension",
+      "n": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "random_baseline": 0.25
+    },
+    "reasoning": {
+      "domain": "reasoning",
+      "n": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "random_baseline": 0.25
+    },
+    "visual_arts": {
+      "domain": "visual_arts",
+      "n": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "random_baseline": 0.25
+    }
+  },
+  "mean_quiz_accuracy": 0.2107843137254902,
+  "_note_persian": "Persian eval uses the 12-paragraph hand-written seed (demo); the 13 Persian docs in dedup mostly landed in the train split."
+}

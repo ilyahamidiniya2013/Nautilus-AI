@@ -1,7 +1,3 @@
+*.tokens.pt
 __pycache__/
 *.pyc
-checkpoints/
-data/*.txt
-data/*.pt
-data/tokenizer.json
-data/meta.json
