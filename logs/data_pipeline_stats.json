@@ -1,0 +1,19 @@
+{
+  "ingested": 5019,
+  "after_quality": 5019,
+  "exact_dups": 1,
+  "near_dups": 0,
+  "after_dedup": 5018,
+  "train_docs": 4875,
+  "train_domains": {
+    "stories": 4862,
+    "language_fa": 13
+  },
+  "validation_docs": 98,
+  "test_docs": 45,
+  "languages": {
+    "en": 5005,
+    "fa": 13
+  },
+  "manifest": "data/deduplicated/manifest.json"
+}

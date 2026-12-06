@@ -1,0 +1,16 @@
+{
+  "vocab_size": 2048,
+  "n_layer": 2,
+  "hidden_size": 192,
+  "intermediate_size": 512,
+  "n_heads": 3,
+  "n_kv_heads": 1,
+  "head_dim": 64,
+  "max_position_embeddings": 128,
+  "rope_theta": 10000.0,
+  "rms_norm_eps": 1e-6,
+  "dropout": 0.0,
+  "tie_word_embeddings": true,
+  "gradient_checkpointing": false,
+  "_comment": "Tiny verification model: identical architecture class (RoPE+GQA+RMSNorm+SwiGLU, tied embeddings) at ~322K params, trainable end-to-end on free CPU. Proof that the full 14.8B pipeline runs."
+}

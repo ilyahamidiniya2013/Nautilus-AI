@@ -1,0 +1,6 @@
+{
+  "target_vocab_size": 2048,
+  "actual_vocab_size": 2048,
+  "merges_learned": 1788,
+  "train_chars": 150000
+}
